@@ -5,8 +5,8 @@
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/rdata/conversion/_conversion.py:918: UserWarning: Missing constructor for R class "tbl". The constructor for class "data.frame" will be used instead.
   warnings.warn(
 Downloading https://cricsheet.org/downloads/recently_added_7_json.zip
-80 files in zip, 53 new
+80 files in zip, 0 new
 latest match in data: 2026-12-02 00:00:00
-53 new matches, 52 recent enough to alert on
+0 new matches, 0 recent enough to alert on
 sent 0 alerts
-sent 4 alerts
+sent 1 alerts
