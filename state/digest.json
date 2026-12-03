@@ -1,0 +1,72 @@
+[
+{
+"key": "t20ton:1528709:MR Marsh",
+"match": "England v Australia",
+"text": "T20I hundred: MR Marsh 119 (57b) for Australia v England"
+},
+{
+"key": "t20ton:1528710:MR Marsh",
+"match": "Australia v England",
+"text": "T20I hundred: MR Marsh 105 (58b) for Australia v England"
+},
+{
+"key": "hs:1543977:P Litchfield",
+"match": "Sydney Thunder v Adelaide Strikers",
+"text": "P Litchfield 121* (67b): joint-5th-highest score in WBBL (since 2015)"
+},
+{
+"key": "tt:1543977:1",
+"match": "Sydney Thunder v Adelaide Strikers",
+"text": "Sydney Thunder 240/4: 2nd-highest total in WBBL (since 2015)"
+},
+{
+"key": "tt:1543977:2",
+"match": "Sydney Thunder v Adelaide Strikers",
+"text": "Adelaide Strikers 233/3: 3rd-highest total in WBBL (since 2015)"
+},
+{
+"key": "fastfifty:1543980:CL Tryon",
+"match": "Melbourne Stars v Melbourne Renegades",
+"text": "CL Tryon: 16-ball fifty, joint-2nd-fastest in WBBL (since 2015)"
+},
+{
+"key": "fastfifty:1543983:TM McGrath",
+"match": "Adelaide Strikers v Hobart Hurricanes",
+"text": "TM McGrath: 21-ball fifty, joint-5th-fastest in WBBL (since 2015)"
+},
+{
+"key": "chase:1543983",
+"match": "Adelaide Strikers v Hobart Hurricanes",
+"text": "Hobart Hurricanes chase 217: 2nd-highest successful chase in WBBL (since 2015)"
+},
+{
+"key": "fastfifty:1557449:SE Rutherford",
+"match": "MI Emirates v Abu Dhabi Knight Riders",
+"text": "SE Rutherford: 17-ball fifty, 2nd-fastest in ILT20 (since 2023)"
+},
+{
+"key": "ms:Women's Big Bash League:4e6ef14f:runs:2000",
+"match": "",
+"text": "P Litchfield (Sydney Thunder) passes 2,000 WBBL runs: now 2,071 in 90 matches"
+},
+{
+"key": "ms:Women's Big Bash League:2e0b6638:runs:1500",
+"match": "",
+"text": "EA Burns (Sydney Sixers) passes 1,500 WBBL runs: now 1,521 in 99 matches"
+},
+{
+"key": "ms:Women's Big Bash League:d7ff1adc:runs:1000",
+"match": "",
+"text": "CR Knott (Brisbane Heat) passes 1,000 WBBL runs: now 1,001 in 72 matches"
+},
+{
+"key": "ms:Men's Test:ba5e1069:runs:2000",
+"match": "",
+"text": "R Ravindra (New Zealand) passes 2,000 Test runs: now 2,037 in 26 matches"
+},
+{
+"key": "nug:1543985:324b9eee:bat:2:low1",
+"match": "Perth Scorchers Women v Brisbane Heat Women",
+"text": "Georgia Redmayne 0 (1): a golden duck, her 8th in the WBBL"
+}
+]
