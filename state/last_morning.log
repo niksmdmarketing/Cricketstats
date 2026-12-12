@@ -1,12 +1,1 @@
-Traceback (most recent call last):
-  File "/home/runner/work/Cricketstats/Cricketstats/alerts/run.py", line 493, in <module>
-    {"daily": daily, "live": live, "test": test, "status": status, "preview": preview, "build": build,
-  File "/home/runner/work/Cricketstats/Cricketstats/alerts/run.py", line 193, in morning
-    tg.send("\n".join(lines), silent=True)
-  File "/home/runner/work/Cricketstats/Cricketstats/alerts/telegram.py", line 79, in send
-    res = _api("sendMessage", **payload)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Cricketstats/Cricketstats/alerts/telegram.py", line 25, in _api
-    raise RuntimeError(f"Telegram {method}: network error {type(e).__name__}") from None
-RuntimeError: Telegram sendMessage: network error ConnectionError
-
+morning pack: 3 posts, 5 digest items
