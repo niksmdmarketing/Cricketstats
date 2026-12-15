@@ -13,5 +13,20 @@
 "key": "chase:1557472",
 "match": "Dubai Capitals v Abu Dhabi Knight Riders",
 "text": "Abu Dhabi Knight Riders chase 195: 4th-highest successful chase in ILT20 (since 2023)"
+},
+{
+"key": "nug:1563431:bc969efb:bat:2:low1",
+"match": "Sri Lanka Women v Australia Women",
+"text": "Ashleigh Gardner 12 (9): her last 4 ODI innings: 4, 12, 5, 12"
+},
+{
+"key": "nug:1563431:team",
+"match": "Sri Lanka Women v Australia Women",
+"text": ": Australia's 8th ODI win in a row over Sri Lanka"
+},
+{
+"key": "nug:1545499:f787e0eb:ar:2:3",
+"match": "Brisbane Heat v Sydney Sixers",
+"text": "Jack Edwards: 55 runs and 3 wickets: only the 4th player to score 55+ and take 3+ wickets in the same BBL match"
 }
 ]
