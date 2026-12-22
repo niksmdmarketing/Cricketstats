@@ -3,5 +3,30 @@
 "key": "nug:1545505:331ea488:bat:2:low1",
 "match": "Melbourne Stars v Brisbane Heat",
 "text": "Usman Khawaja 3 (4): his last 5 BBL innings: 19, 11, 17, 5, 3"
+},
+{
+"key": "bb:1545504:LR Morris",
+"match": "Hobart Hurricanes v Perth Scorchers",
+"text": "LR Morris 5/11: 5th-best figures in BBL (since 2011)"
+},
+{
+"key": "ms:Women's ODI:be150fc8:runs:4000",
+"match": "",
+"text": "EA Perry (Australia) passes 4,000 ODI runs: now 4,021 in 113 matches"
+},
+{
+"key": "ms:Women's ODI:4e6ef14f:runs:2000",
+"match": "",
+"text": "P Litchfield (Australia) passes 2,000 ODI runs: now 2,007 in 46 matches"
+},
+{
+"key": "ms:Men's Test:df5a6881:runs:3000",
+"match": "",
+"text": "DP Conway (New Zealand) passes 3,000 Test runs: now 3,127 in 40 matches"
+},
+{
+"key": "ms:Men's Test:12b610c2:runs:5000",
+"match": "",
+"text": "TM Head (Australia) passes 5,000 Test runs: now 5,096 in 71 matches"
 }
 ]
